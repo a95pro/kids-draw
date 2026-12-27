@@ -1,7 +1,7 @@
 // 서비스 워커. 빌드할 때 아래 두 상수의 자리표시자가 채워져 dist/sw.js가 된다(vite.config.ts).
 // 앱 파일 전체를 기기에 저장해 두고, 이후 요청은 저장된 것으로 답한다.
-const CACHE = 'kids-draw-16f49d0a085b';
-const FILES = ["assets/index-BRSgygX1.css","assets/index-DZS9M4IL.js","bgm/bright-wish.mp3","bgm/carefree.mp3","bgm/easy-lemon.mp3","bgm/fluffing-a-duck.mp3","bgm/merry-go.mp3","bgm/monkeys-spinning-monkeys.mp3","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
+const CACHE = 'kids-draw-da76bcd544ac';
+const FILES = ["assets/index-Bb3rf2vA.css","assets/index-D9XFPcfH.js","bgm/bright-wish.mp3","bgm/carefree.mp3","bgm/easy-lemon.mp3","bgm/fluffing-a-duck.mp3","bgm/merry-go.mp3","bgm/monkeys-spinning-monkeys.mp3","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
